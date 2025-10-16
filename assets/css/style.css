@@ -769,3 +769,45 @@ footer {
   outline: 0;
   box-shadow: none;
 }
+
+/* === HW10 scoped fixes: readable inputs + proper button colors === */
+.hw10-scope .form-control {
+  color: #000 !important;                 /* make typed text visible */
+  background-color: #fff !important;      /* solid white background */
+  border-color: #8e8e8e !important;
+  box-shadow: none !important;
+}
+.hw10-scope .form-control::placeholder { color: #777; }
+
+/* Input state helpers (optional) */
+.hw10-scope .form-group.has-default .form-control { border-color: #bbb !important; }
+.hw10-scope .form-group.has-error   .help-block   { color: #a94442; }
+.hw10-scope .form-group.has-success .help-block   { color: #3c763d; }
+
+/* Dark Joe forces white text on inputs; override it inside HW10 only */
+.hw10-scope .form-group input,
+.hw10-scope .form-group textarea {
+  color: #000 !important;
+  background-color: #fff !important;
+}
+
+/* Button visibility (theme makes .btn white-on-transparent) */
+.hw10-scope .btn { border-radius: 4px; }
+.hw10-scope .btn-primary {
+  color: #fff !important;
+  background-color: #337ab7 !important;
+  border-color: #2e6da4 !important;
+}
+.hw10-scope .btn-primary:hover,
+.hw10-scope .btn-primary:focus,
+.hw10-scope .btn-primary:active {
+  color: #fff !important;
+  background-color: #286090 !important;
+  border-color: #204d74 !important;
+}
+
+/* Make sure list items are readable in case your theme styles them dark */
+.hw10-scope .list-group-item {
+  color: #000 !important;
+  background-color: #fff !important;
+}

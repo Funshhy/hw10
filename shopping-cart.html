@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HW10 – Shopping Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Local Bootstrap CSS (already in assets/css from hw9 copy) -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Your theme / overrides if any -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Optional: keep things tidy without changing your theme globally */
+    .hw10-scope .panel { border-radius: 4px; }
+    .hw10-scope .form-group.has-error .help-block { color: #a94442; }
+    .hw10-scope .form-group.has-success .help-block { color: #3c763d; }
+  </style>
+</head>
+<body>
+  <div class="container hw10-scope" style="max-width:820px;margin-top:40px;">
+    <div class="page-header">
+      <h1>HW10 – Shopping List <small>Bootstrap + JS</small></h1>
+    </div>
+
+    <!-- Controls -->
+    <div class="row">
+      <div class="col-sm-8">
+        <div class="form-group has-default" id="group-item">
+          <label for="itemName" class="control-label">Item name</label>
+          <input id="itemName" type="text" class="form-control" placeholder="e.g., Eggs">
+          <span id="help-item" class="help-block">Enter an item name, then press <strong>Add Item</strong>.</span>
+        </div>
+      </div>
+      <div class="col-sm-4" style="margin-top:25px;">
+        <button id="addBtn" class="btn btn-primary btn-block">Add Item</button>
+      </div>
+    </div>
+
+    <!-- Counter -->
+    <div class="row" style="margin-bottom:15px;">
+      <div class="col-sm-12">
+        <div class="alert alert-info" style="margin-bottom:0;">
+          <strong>Items:</strong> <span id="itemCount">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- List -->
+    <div class="panel panel-default">
+      <div class="panel-heading">
+        <strong>Shopping Items</strong>
+        <span class="text-muted">(click an item to remove it for extra credit)</span>
+      </div>
+      <ul id="itemList" class="list-group">
+        <!-- items will be appended here -->
+      </ul>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="js/shopping-cart.js"></script>
+</body>
+</html>
